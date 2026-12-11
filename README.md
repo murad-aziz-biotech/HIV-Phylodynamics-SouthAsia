@@ -1,2 +1,2 @@
 # HIV-Phylodynamics-SouthAsia
-Time-scaled phylogenetic and molecular clock analysis of HIV-1 transmission dynamics in South Asia
+Lineage-specific phylodynamics, drug resistance, and cross-border transmission of HIV-1 in South Asia (2001–2026)
